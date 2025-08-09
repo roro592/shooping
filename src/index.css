@@ -1,0 +1,20 @@
+.navbar{
+  background-color: cadetblue;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+ul{
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+div .products-container{
+  
+}
+
+
+
+
+
+
