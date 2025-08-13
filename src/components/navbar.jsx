@@ -6,7 +6,7 @@ function Navbar() {
     <h3>shopping</h3>
     <ul>
       <li><Link to="/" >home</Link></li>
-      <li><Link to="/Addtocard">Addtocard</Link></li>
+      <li><Link to="/Addtocard">Addtocart</Link></li>
       <li><Link to="/Sighup">SIGNUP</Link></li>
     </ul>
   </div>

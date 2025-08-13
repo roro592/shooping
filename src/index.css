@@ -9,9 +9,144 @@ ul{
   gap: 15px;
   list-style: none;
 }
-div .products-container{
-  
+/* حبة أساسيات مفيدة */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
+
+:root {
+  --bg: #0b1020;
+  --card: #121831;
+  --text: #e9eefb;
+  --muted: #a7b0c6;
+  --primary: #6aa2ff;
+  --primary-2: #8bc6ff;
+  --ring: rgba(106, 162, 255, 0.35);
+  --border: #24304d;
+  --shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+body {
+  background: linear-gradient(180deg, #0a0f1e 0%, #0d1430 100%);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* غلاف الصفحة */
+.home {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* عنوان */
+.home__title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  margin: 0 0 18px;
+}
+
+/* شبكة الكروت */
+.products {
+  display: grid;                          /* CSS Grid */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* شبكة مرنة */
+  gap: 18px;
+}
+
+/* الكارت */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: #2f3d60;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+
+/* صورة المنتج */
+.card__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;   /* يحافظ على نسبة أبعاد ثابتة */
+  object-fit: cover;     /* قص ذكي للصورة داخل الحاوية */
+  display: block;
+}
+
+/* محتوى الكارت */
+.card__body {
+  padding: 14px 14px 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.card__name {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.card__desc {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.card__price {
+  font-weight: 700;
+  font-size: 15px;
+  margin-top: 2px;
+}
+
+/* زر الإضافة */
+.card__btn {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border: 1px solid #3a56a1;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary-2) 100%);
+  color: #08122a;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: box-shadow .15s ease, transform .05s ease, background .15s ease;
+}
+
+.card__btn:hover {
+  box-shadow: 0 0 0 6px var(--ring);
+}
+
+.card__btn:active {
+  transform: translateY(1px);
+}
+
+/* فاصل */
+.card hr {
+  border: none;
+  border-top: 1px dashed #2b3758;
+  margin: 10px 0 0;
+  opacity: .6;
+}
+
+/* استجابة للموبايل الصغير جداً */
+@media (max-width: 360px) {
+  .home {
+    padding: 14px;
+  }
+  .home__title {
+    font-size: 24px;
+  }
+}
+
 
 
 
